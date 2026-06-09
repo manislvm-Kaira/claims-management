@@ -1,0 +1,50 @@
+# Claude Code local agent tooling (bundled JDK, skills, settings) — not part of the app
+.claude/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Node / Angular build output
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+*.tsbuildinfo
+
+# Java / Maven (Spring Boot backend)
+backend/target/
+*.class
+*.jar
+*.war
+!**/maven-wrapper.jar
+
+# Playwright / E2E
+e2e/test-results/
+e2e/playwright-report/
+e2e/blob-report/
+e2e/.cache/
+**/playwright/.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+**/.docker/
